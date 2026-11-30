@@ -12,7 +12,7 @@
 
 ## 🧑‍💻 À propos
 
-Diplômé de **Polytech Clermont** (Ingénierie Mathématique & Data Science, vice-major), je suis **Ingénieur IA chez Infologic** depuis septembre 2026.
+Diplômé de **Polytech Clermont** (Ingénierie Mathématique & Data Science), je suis **Ingénieur IA chez Infologic** depuis septembre 2026.
 Je me définis comme un **profil complet**, capable de mener un projet IA de sa théorie jusqu'à sa mise en service :
 
 - 📐 **La théorie du Machine Learning** : optimisation et descente de gradient, architectures de Deep Learning (CNN, Transformers, RL), méthodes non supervisées comme le clustering ou la PCA
